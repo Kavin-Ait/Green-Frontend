@@ -26,7 +26,7 @@ jobs:
 
             echo "Connected to Frontend EC2"
 
-            cd /home/ubuntu/taskmanager-frontend
+            cd /home/ubuntu/taskmanager-frontend-green
 
             echo "Pulling latest code..."
             git pull --ff-only origin main
