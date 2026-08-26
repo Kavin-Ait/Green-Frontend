@@ -254,7 +254,7 @@ function App() {
 
             <div>
               <h1>Task Flow</h1>
-              <span>Smart task management</span>
+              <span>Smart task management System</span>
             </div>
           </div>
 
